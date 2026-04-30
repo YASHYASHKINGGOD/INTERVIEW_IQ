@@ -1,0 +1,246 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=DM+Serif+Display&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:#fff;color:#111827}
+.sg{padding:8px 0}
+.sg-section{margin-bottom:36px}
+.sg-label{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#9CA3AF;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #F3F4F6}
+.sg-row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+
+.swatch{width:56px;text-align:center}
+.swatch-block{height:40px;border-radius:8px;margin-bottom:6px}
+.swatch-name{font-size:11px;color:#6B7280;font-weight:500}
+.swatch-hex{font-size:10px;color:#9CA3AF;font-family:monospace}
+
+.type-row{margin-bottom:14px}
+.type-meta{font-size:11px;color:#9CA3AF;font-family:monospace;margin-top:3px}
+
+.comp-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+
+.btn-p{display:inline-flex;align-items:center;padding:10px 20px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;background:#2563EB;color:#fff;border:none;cursor:pointer}
+.btn-s{display:inline-flex;align-items:center;padding:10px 20px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;background:#fff;color:#374151;border:1px solid #E5E7EB;cursor:pointer}
+.btn-g{display:inline-flex;align-items:center;padding:8px 14px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;background:transparent;color:#2563EB;border:none;cursor:pointer}
+.btn-d{display:inline-flex;align-items:center;padding:10px 20px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;background:#EFF6FF;color:#1D4ED8;border:1px solid #BFDBFE;cursor:pointer}
+
+.badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:500}
+.score-strong{background:#DCFCE7;color:#166534}
+.score-good{background:#EFF6FF;color:#1E40AF}
+.score-needs{background:#FEF9C3;color:#854D0E}
+.score-weak{background:#FEE2E2;color:#991B1B}
+.badge-gray{background:#F3F4F6;color:#6B7280}
+.badge-blue{background:#EFF6FF;color:#1D4ED8}
+
+.card-demo{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:16px;min-width:200px}
+
+.input-demo{width:100%;padding:9px 12px;border:1px solid #E5E7EB;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:14px;color:#111827;outline:none}
+
+.progress-demo{height:6px;background:#F3F4F6;border-radius:3px;overflow:hidden;width:180px}
+.progress-fill{height:100%;border-radius:3px}
+
+.q-card-demo{border:1px solid #E5E7EB;border-radius:12px;overflow:hidden;width:100%}
+.q-header{padding:12px 14px;display:flex;align-items:center;justify-content:space-between;background:#fff}
+.q-body{padding:14px;background:#F9FAFB;border-top:1px solid #F3F4F6}
+.q-body p{font-size:13px;color:#374151;line-height:1.6}
+.q-body .suggestion{background:#EFF6FF;border-left:3px solid #60A5FA;padding:10px 12px;border-radius:0 6px 6px 0;margin-top:10px;font-size:13px;color:#1E3A8A}
+
+.spacing-box{display:flex;flex-direction:column;gap:0;font-size:11px}
+.sp-row{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.sp-vis{background:#BFDBFE;border-radius:3px}
+.sp-label{font-family:monospace;color:#6B7280;font-size:11px;min-width:60px}
+.sp-val{color:#1D4ED8;font-weight:500;font-size:11px}
+
+.grid-demo{display:grid;gap:8px;width:100%}
+.grid-cell{background:#EFF6FF;border-radius:6px;padding:10px;font-size:12px;color:#1D4ED8;font-weight:500;text-align:center}
+
+.nav-demo{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border:1px solid #E5E7EB;border-radius:10px;background:#fff}
+.nav-logo{font-family:'DM Serif Display',serif;font-size:18px;color:#2563EB}
+.nav-avatar{width:30px;height:30px;border-radius:50%;background:#DBEAFE;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:#1D4ED8}
+</style>
+
+<div class="sg">
+
+  <div class="sg-section">
+    <div class="sg-label">Typography</div>
+    <div class="type-row">
+      <div style="font-family:'DM Serif Display',serif;font-size:28px;color:#111827;line-height:1.2">InterviewIQ</div>
+      <div class="type-meta">DM Serif Display · 28px · Display / Logo</div>
+    </div>
+    <div class="type-row">
+      <div style="font-family:'DM Sans',sans-serif;font-size:22px;font-weight:500;color:#111827">Your interview feedback</div>
+      <div class="type-meta">DM Sans · 22px · 500 · Page heading</div>
+    </div>
+    <div class="type-row">
+      <div style="font-family:'DM Sans',sans-serif;font-size:17px;font-weight:500;color:#111827">Resume · Behavioural · Product case</div>
+      <div class="type-meta">DM Sans · 17px · 500 · Section heading</div>
+    </div>
+    <div class="type-row">
+      <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:400;color:#374151;line-height:1.6">Your answer lacked a concrete result. Try ending with a specific metric or outcome that shows the impact of your actions.</div>
+      <div class="type-meta">DM Sans · 14px · 400 · Body</div>
+    </div>
+    <div class="type-row">
+      <div style="font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;color:#9CA3AF;letter-spacing:.06em;text-transform:uppercase">Question type</div>
+      <div class="type-meta">DM Sans · 12px · 500 · uppercase · Label</div>
+    </div>
+    <div class="type-row">
+      <div style="font-family:monospace;font-size:13px;color:#1D4ED8">thread_id · question_type · score</div>
+      <div class="type-meta">System mono · 13px · Code / data</div>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Colour palette</div>
+    <div class="sg-row">
+      <div class="swatch"><div class="swatch-block" style="background:#EFF6FF"></div><div class="swatch-name">Blue 50</div><div class="swatch-hex">#EFF6FF</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#BFDBFE"></div><div class="swatch-name">Blue 200</div><div class="swatch-hex">#BFDBFE</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#60A5FA"></div><div class="swatch-name">Blue 400</div><div class="swatch-hex">#60A5FA</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#2563EB"></div><div class="swatch-name">Blue 600</div><div class="swatch-hex">#2563EB</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#1D4ED8"></div><div class="swatch-name">Blue 700</div><div class="swatch-hex">#1D4ED8</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#1E3A8A"></div><div class="swatch-name">Blue 900</div><div class="swatch-hex">#1E3A8A</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#F9FAFB;border:1px solid #F3F4F6"></div><div class="swatch-name">Gray 50</div><div class="swatch-hex">#F9FAFB</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#E5E7EB"></div><div class="swatch-name">Gray 200</div><div class="swatch-hex">#E5E7EB</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#6B7280"></div><div class="swatch-name">Gray 500</div><div class="swatch-hex">#6B7280</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#111827"></div><div class="swatch-name">Gray 900</div><div class="swatch-hex">#111827</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#DCFCE7"></div><div class="swatch-name">Green 100</div><div class="swatch-hex">#DCFCE7</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#FEF9C3"></div><div class="swatch-name">Amber 100</div><div class="swatch-hex">#FEF9C3</div></div>
+      <div class="swatch"><div class="swatch-block" style="background:#FEE2E2"></div><div class="swatch-name">Red 100</div><div class="swatch-hex">#FEE2E2</div></div>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Score badges</div>
+    <div class="comp-row">
+      <span class="badge score-strong">Strong</span>
+      <span class="badge score-good">Good</span>
+      <span class="badge score-needs">Needs work</span>
+      <span class="badge score-weak">Weak</span>
+      <span class="badge badge-blue">Product case</span>
+      <span class="badge badge-gray">Resume</span>
+      <span class="badge badge-gray">Behavioural</span>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Buttons</div>
+    <div class="comp-row">
+      <button class="btn-p">Start recording</button>
+      <button class="btn-s">Upload file</button>
+      <button class="btn-d">View report</button>
+      <button class="btn-g">Skip for now</button>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Navigation bar</div>
+    <div class="nav-demo">
+      <div class="nav-logo">InterviewIQ</div>
+      <div style="display:flex;gap:20px;font-size:14px;color:#6B7280">
+        <span style="color:#2563EB;font-weight:500">Home</span>
+        <span>History</span>
+        <span>Progress</span>
+      </div>
+      <div class="nav-avatar">AK</div>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Form input</div>
+    <input class="input-demo" placeholder="e.g. Senior Product Manager" style="max-width:320px"/>
+    <div style="font-size:11px;color:#9CA3AF;margin-top:6px;font-family:monospace">border: 1px solid #E5E7EB · focus: #60A5FA · radius: 8px · height: 40px</div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Progress bars</div>
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:280px">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="font-size:12px;color:#6B7280;width:60px">Clarity</div>
+        <div class="progress-demo"><div class="progress-fill" style="width:88%;background:#2563EB"></div></div>
+        <div style="font-size:12px;font-weight:500;color:#1D4ED8">88</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="font-size:12px;color:#6B7280;width:60px">Structure</div>
+        <div class="progress-demo"><div class="progress-fill" style="width:64%;background:#60A5FA"></div></div>
+        <div style="font-size:12px;font-weight:500;color:#6B7280">64</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div style="font-size:12px;color:#6B7280;width:60px">Specificity</div>
+        <div class="progress-demo"><div class="progress-fill" style="width:42%;background:#FCD34D"></div></div>
+        <div style="font-size:12px;font-weight:500;color:#92400E">42</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Question feedback card</div>
+    <div class="q-card-demo">
+      <div class="q-header">
+        <div>
+          <div style="font-size:13px;font-weight:500;color:#111827;margin-bottom:4px">Tell me about a product you improved at your last company</div>
+          <div style="display:flex;gap:6px;align-items:center">
+            <span class="badge badge-gray" style="font-size:11px">Resume</span>
+            <span class="badge score-needs" style="font-size:11px">Needs work · 58</span>
+          </div>
+        </div>
+        <div style="font-family:'DM Serif Display',serif;font-size:24px;color:#2563EB">58</div>
+      </div>
+      <div class="q-body">
+        <p><strong style="color:#166534">What was good:</strong> Clear ownership language. Good problem setup.</p>
+        <p style="margin-top:8px"><strong style="color:#991B1B">What was missing:</strong> No metric stated for the outcome. "It improved significantly" is not a result.</p>
+        <div class="suggestion">Try ending with: "...which increased checkout completion by 14% over the next quarter."</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Spacing scale</div>
+    <div class="spacing-box">
+      <div class="sp-row"><div class="sp-vis" style="width:4px;height:14px"></div><div class="sp-label">4px</div><div class="sp-val">xs — icon gaps</div></div>
+      <div class="sp-row"><div class="sp-vis" style="width:8px;height:14px"></div><div class="sp-label">8px</div><div class="sp-val">sm — tight internal</div></div>
+      <div class="sp-row"><div class="sp-vis" style="width:12px;height:14px"></div><div class="sp-label">12px</div><div class="sp-val">md — component gaps</div></div>
+      <div class="sp-row"><div class="sp-vis" style="width:16px;height:14px"></div><div class="sp-label">16px</div><div class="sp-val">lg — card padding</div></div>
+      <div class="sp-row"><div class="sp-vis" style="width:24px;height:14px"></div><div class="sp-label">24px</div><div class="sp-val">xl — section gaps</div></div>
+      <div class="sp-row"><div class="sp-vis" style="width:40px;height:14px"></div><div class="sp-label">40px</div><div class="sp-val">2xl — page sections</div></div>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Border radius</div>
+    <div class="sg-row">
+      <div style="text-align:center">
+        <div style="width:48px;height:48px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:4px;margin-bottom:6px"></div>
+        <div style="font-size:11px;color:#6B7280">4px</div>
+        <div style="font-size:10px;color:#9CA3AF">badges</div>
+      </div>
+      <div style="text-align:center">
+        <div style="width:48px;height:48px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:8px;margin-bottom:6px"></div>
+        <div style="font-size:11px;color:#6B7280">8px</div>
+        <div style="font-size:10px;color:#9CA3AF">buttons · inputs</div>
+      </div>
+      <div style="text-align:center">
+        <div style="width:48px;height:48px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;margin-bottom:6px"></div>
+        <div style="font-size:11px;color:#6B7280">12px</div>
+        <div style="font-size:10px;color:#9CA3AF">cards</div>
+      </div>
+      <div style="text-align:center">
+        <div style="width:48px;height:48px;background:#EFF6FF;border:1px solid #BFDBFE;border-radius:24px;margin-bottom:6px"></div>
+        <div style="font-size:11px;color:#6B7280">24px</div>
+        <div style="font-size:10px;color:#9CA3AF">pills · avatar</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sg-section">
+    <div class="sg-label">Layout grid</div>
+    <div class="grid-demo" style="grid-template-columns:1fr 1fr 1fr">
+      <div class="grid-cell">Score</div>
+      <div class="grid-cell">Score</div>
+      <div class="grid-cell">Score</div>
+    </div>
+    <div style="margin-top:8px" class="grid-demo" style="grid-template-columns:2fr 1fr">
+      <div class="grid-cell" style="background:#EFF6FF">Transcript + feedback (2/3)</div>
+      <div class="grid-cell">Summary (1/3)</div>
+    </div>
+    <div style="font-size:11px;color:#9CA3AF;margin-top:8px;font-family:monospace">max-width: 960px · gutter: 24px · column gap: 16px</div>
+  </div>
+
+</div>

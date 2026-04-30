@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+sessions/
+*.pyc
+*.pyo
+*.pyd
+profile.json
+*.egg-info/
+node_modules/
+frontend/out/
+frontend/dist/
+
+.DS_Store
